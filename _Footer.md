@@ -1,0 +1,1 @@
+Treat the developer to a cup of coffee for boosting enthusiasm in development: https://www.buymeacoffee.com/yourusername
