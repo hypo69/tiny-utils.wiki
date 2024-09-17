@@ -1,17 +1,24 @@
-# Navigation
-- Printing
+# Module Overview
+
+This module provides a collection of utilities for handling various data formats, including text, JSON, CSV, and Excel files, as well as image and video processing. Each section includes functions and classes designed to simplify data manipulation, file operations, and media handling.
+
+## Navigation
+
+- **Printing**
   - [`pprint()`](https://github.com/hypo69/tiny-utils/wiki/pprint)  
-    Function handles various data types and structures such as strings, dictionaries, lists, and objects. It also supports file reading if a file path is passed as a string.
-- Files and Directories
+    A versatile function that handles various data types and structures such as strings, dictionaries, lists, and objects. It supports file reading when a file path is provided as a string.
+
+- **Files and Directories**
   - [`save_text_file()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#save_text_file)  
-    Saves the provided data to a file.
+    Saves the provided data to a specified file.
   - [`read_text_file()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#read_text_file)  
-    Reads the content of a text file.
+    Reads and returns the content of a text file.
   - [`get_filenames()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#get_filenames)  
-    Retrieves all filenames from a specified directory. It supports filtering by file extension and handles errors gracefully.
+    Retrieves all filenames from a specified directory, with support for filtering by file extension and graceful error handling.
   - [`get_directory_names()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#get_directory_names)  
-    Retrieves all directory names from a specified directory. It supports filtering by directory name and handles errors gracefully.
-- JSON Read and Write
+    Retrieves all directory names from a specified directory, with support for filtering by directory name and graceful error handling.
+
+- **JSON Read and Write**
   - [`j_dumps()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#j_dumps)  
     Serializes JSON or `SimpleNamespace` objects into JSON format and writes them to a file or returns the JSON data as a dictionary.
   - [`j_loads()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#j_loads)  
@@ -22,7 +29,8 @@
     Merges a list of dictionaries into a single dictionary if they have the same structure.
   - [`convert_to_namespace()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#convert_to_namespace)  
     Converts a dictionary to a `SimpleNamespace` object.
-- CSV and XLS Read and Write
+
+- **CSV and XLS Read and Write**
   - [`read_csv_file()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#read_csv_file)  
     Reads the content of a CSV file and returns it as a list of dictionaries.
   - [`save_csv_file()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#save_csv_file)  
@@ -37,23 +45,30 @@
     Converts all sheets in an Excel file to JSON format and saves them to a file.
   - [`json_to_xls()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#xls_to_json)  
     Converts JSON data to an Excel file.
-- Image and Video
-  - [`save_png_from_url()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#save_png_from_url)
-  - [`save_png()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#save_png)
-  - [`get_image_data()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#get_image_data)
-  - [`save_video_from_url()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#save_video_from_url)
-  - [`get_video_data()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#get_video_data)
+
+- **Image and Video**
+  - [`save_png_from_url()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#save_png_from_url)  
+    Saves a PNG image from a given URL.
+  - [`save_png()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#save_png)  
+    Saves a PNG image from raw data.
+  - [`get_image_data()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#get_image_data)  
+    Retrieves image data from a file or URL.
+  - [`save_video_from_url()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#save_video_from_url)  
+    Saves a video from a given URL.
+  - [`get_video_data()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#get_video_data)  
+    Retrieves video data from a file or URL.
   - [`TextToImageGenerator`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#texttoimagegenerator-class)  
-    Generates PNG images of text lines using the Pillow library. It offers various configuration options for customizing the appearance of the generated images.
+    Generates PNG images of text lines using the Pillow library. Offers various configuration options for customizing the appearance of the generated images.
     - [`generate_images()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#generate_images)  
       Generates PNG images for a list of text lines.
     - [`assign_path()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#assign_path)  
       Determines the path for saving the output image.
     - [`generate_png()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#generate_png)  
       Creates a PNG image with the given text.
-- Converters
+
+- **Converters**
   - [`base64_to_tmpfile()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#base64_to_tmpfile)  
-    Decodes Base64 encoded content and writes it to a temporary file with the same extension as the provided file name. It returns the path to the temporary file.
+    Decodes Base64 encoded content and writes it to a temporary file with the same extension as the provided file name. Returns the path to the temporary file.
   - [`csv2dict()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#csv2dict)  
     Converts CSV data to JSON format, returning the data as a list of dictionaries or a list of values, depending on the CSV structure.
   - [`csv2json()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#csv2json)  
