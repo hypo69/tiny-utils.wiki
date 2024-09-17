@@ -289,7 +289,7 @@ The `dict2ns` function recursively converts dictionaries to `SimpleNamespace` ob
 Alice
 >>> print(ns_obj.address.street)
 123 Main St
-
+```
 
 ## `ns2dict()`
 
