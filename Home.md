@@ -79,5 +79,3 @@ This module provides a collection of utilities for handling various data formats
      function saves a list of dictionaries to a CSV file.
   - [`dict2ns()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#dict2ns)  function recursively converts dictionaries to `SimpleNamespace` objects. It can handle nested dictionaries and lists of dictionaries, converting all of them into `SimpleNamespace` objects.
   - [`ns2dict()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#ns2dict)  function recursively converts `SimpleNamespace` objects back into dictionaries. It can handle nested `SimpleNamespace` objects and lists of `SimpleNamespace` objects, converting all of them into dictionaries.
-## Tests
-## Tests
