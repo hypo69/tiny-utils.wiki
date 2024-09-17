@@ -19,5 +19,7 @@
   - [`save_png_from_url()`](#)
   - [`save_png()`](#)
   - [`get_image_data()`](#)
+  - [`save_video_from_url()`](#)
+  - [`get_video_data()`](#)
 
 
