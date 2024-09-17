@@ -35,5 +35,5 @@
     - [`generate_png()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#generate_png)  Creates a PNG image with the given text.
 - Convertors
     - [`base64_to_tmpfile()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#base64_to_tmpfile)  function decodes Base64 encoded content and writes it to a temporary file with the same extension as the provided file name. It returns the path to the temporary file.
-
-
+    - [`csv2dict()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#csv2dict)  function converts CSV data to JSON format, returning the data as a list of dictionaries or a list of values, depending on the CSV structure.
+    - [`csv2json()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#csv2json)  function converts CSV data to JSON format, returning the data as a list of dictionaries or a list of values, depending on the CSV structure.
