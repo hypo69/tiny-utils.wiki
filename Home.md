@@ -5,7 +5,7 @@ This module provides a collection of utilities for handling various data formats
 ## Navigation
 
 - **Printing**
-  - [`pprint()`](https://github.com/hypo69/tiny-utils/wiki/pprint)  
+  - [`pprint()`](https://github.com/hypo69/tiny-utils/wiki/Printing#pprint-function)  
     A versatile function that handles various data types and structures such as strings, dictionaries, lists, and objects. It supports file reading when a file path is provided as a string.
 
 - **Files and Directories**
