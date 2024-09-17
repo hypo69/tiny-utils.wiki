@@ -31,8 +31,8 @@
   - [`get_video_data()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#get_video_data)
   - [`TextToImageGenerator`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#texttoimagegenerator-class)  class generates PNG images of text lines using the Pillow library. It offers various configuration options for customizing the appearance of the generated images.
     - [`generate_images()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#generate_images)  Generates PNG images for a list of text lines.
-    - [`assign_path()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#assign_path)  Determines the path for saving the output image.
-    - [`generate_png()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#generate_png)  Creates a PNG image with the given text.
+    - [`assign_path()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#assign_path)  function determines the path for saving the output image.
+    - [`generate_png()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#generate_png)  function creates a PNG image with the given text.
 - Convertors
     - [`base64_to_tmpfile()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#base64_to_tmpfile)  function decodes Base64 encoded content and writes it to a temporary file with the same extension as the provided file name. It returns the path to the temporary file.
     - [`csv2dict()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#csv2dict)  function converts CSV data to JSON format, returning the data as a list of dictionaries or a list of values, depending on the CSV structure.
