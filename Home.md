@@ -15,15 +15,16 @@
   - [`merge_dicts()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#merge_dicts)  function merges a list of dictionaries into a single dictionary if they have the same structure.
   - [`convert_to_namespace()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#convert_to_namespace)   function converts a dictionary to a SimpleNamespace object.
 - CSV read snd write
-  - [`read_csv_file()`](#)
-  - [`save_csv_file()`](#)
-  - [`json_to_csv()`](#)
-  - [`csv_to_json()`](#)
+  - [`read_csv_file()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#read_csv_file)
+  - [`save_csv_file()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#save_csv_file)
+  - [`json_to_csv()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#json_to_csv)
+  - [`csv_to_json()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#csv_to_json)
 - Image and video manipulation
   - [`save_png_from_url()`](#)
   - [`save_png()`](#)
   - [`get_image_data()`](#)
   - [`save_video_from_url()`](#)
+  - [`get_video_data()`](#)
   - [`get_video_data()`](#)
 
 
