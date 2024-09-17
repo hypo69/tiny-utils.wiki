@@ -4,7 +4,7 @@
   function handles various data types and structures such as strings, dictionaries, lists, and objects.  
   It also supports file reading if a file path is passed as a string.
 - Files and Directories
-  - [`save_text_file()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#save_text_file-function)  Saves the provided data to a file
+  - [`save_text_file()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#save_text_file)  Saves the provided data to a file
   - [`read_text_file()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#read_text_file-function)  Reads the content of a text file.
   - [`get_filenames()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#get_filenames-function)   function retrieves all filenames from a specified directory. It supports filtering by file extension and handles errors gracefully.
   - [`get_directory_names()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#get_directory_names-function) function is used to save various types of data to a specified file. It can handle strings, lists, and dictionaries, and allows specifying the file mode (write or append). This function also handles exceptions and logs errors if they occur.
