@@ -6,3 +6,8 @@
   - [`read_text_file()`](#)
   - [`get_filenames()`](#)
   - [`get_directory_names()`](#)
+- JSON read, write
+  - [`j_loads()`](#)
+  - [`j_loads_ns()`](#)
+  - [`j_dumps()`](#)
+
