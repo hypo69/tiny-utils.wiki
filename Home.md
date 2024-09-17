@@ -6,16 +6,16 @@
   - [`read_text_file()`](#)
   - [`get_filenames()`](#)
   - [`get_directory_names()`](#)
-- JSON read, write
+- JSON read and write
   - [`j_loads()`](#)
   - [`j_loads_ns()`](#)
   - [`j_dumps()`](#)
-- CSV read, write
+- CSV read snd write
   - [`read_csv_file()`](#)
   - [`save_csv_file()`](#)
   - [`json_to_csv()`](#)
   - [`csv_to_json()`](#)
-- Image an video manipulation
+- Image and video manipulation
   - [`save_png_from_url()`](#)
   - [`save_png()`](#)
   - [`get_image_data()`](#)
