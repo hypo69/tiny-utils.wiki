@@ -33,5 +33,6 @@
     - [`generate_images()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#generate_images)  Generates PNG images for a list of text lines.
     - [`assign_path()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#assign_path)  Determines the path for saving the output image.
     - [`generate_png()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#generate_png)  Creates a PNG image with the given text.
+- Convertors
 
 
