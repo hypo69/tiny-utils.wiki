@@ -19,12 +19,13 @@
   - [`save_csv_file()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#save_csv_file)   function reads the content of a CSV file and returns it as a list of dictionaries.
   - [`json_to_csv()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#json_to_csv)  function converts a list of dictionaries from JSON format to a CSV file.
   - [`csv_to_json()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#csv_to_json)  function converts CSV data to JSON format and saves it to a JSON file.
-- Image and video manipulation
-  - [`save_png_from_url()`](#)
-  - [`save_png()`](#)
-  - [`get_image_data()`](#)
-  - [`save_video_from_url()`](#)
-  - [`get_video_data()`](#)
-  - [`get_video_data()`](#)
+- Image and video
+  - [`save_png_from_url()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#save_png_from_url)
+  - [`save_png()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#save_png)
+  - [`get_image_data()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#get_image_data)
+  - [`save_video_from_url()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#save_video_from_url)
+  - [`get_video_data()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#get_video_data)
+  - [`get_video_data()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#get_video_data)
+  [Text2png module](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#texttoimagegenerator-class)
 
 
