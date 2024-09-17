@@ -1,6 +1,7 @@
 # Navigation
 - Printing
-  - [`pprint()`](https://github.com/hypo69/tiny-utils/wiki/pprint) function
+  - [`pprint()`](https://github.com/hypo69/tiny-utils/wiki/pprint) function handles various data types and structures such as strings, dictionaries, lists, and objects.
+    It also supports file reading if a file path is passed as a string.
 - Files and Directories
   - [`save_text_file()`](#)
   - [`read_text_file()`](#)
