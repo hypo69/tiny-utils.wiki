@@ -9,9 +9,11 @@
   - [`get_filenames()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#get_filenames)   function retrieves all filenames from a specified directory. It supports filtering by file extension and handles errors gracefully.
   - [`get_directory_names()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#get_directory_names) function is used to save various types of data to a specified file. It can handle strings, lists, and dictionaries, and allows specifying the file mode (write or append). This function also handles exceptions and logs errors if they occur.
 - JSON read and write
-  - [`j_loads()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read,-write#j_loads)  Load JSON or CSV data from a file, directory, or string
-  - [`j_loads_ns()`](#)
-  - [`j_dumps()`](#)
+  - [`j_dumps()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#j_dumps)  function serializes JSON or SimpleNamespace objects into JSON format and writes them to a file or returns the JSON data as a dictionary.
+  - [`j_loads()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#j_loads)  Load JSON or CSV data from a file, directory, or string
+  - [`j_loads_ns()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#j_loads_ns) function loads JSON or CSV data from a file, directory, or string and converts it into SimpleNamespace objects.
+  - [`merge_dicts()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#merge_dicts)  function merges a list of dictionaries into a single dictionary if they have the same structure.
+  - [`convert_to_namespace()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#convert_to_namespace)   function converts a dictionary to a SimpleNamespace object.
 - CSV read snd write
   - [`read_csv_file()`](#)
   - [`save_csv_file()`](#)
