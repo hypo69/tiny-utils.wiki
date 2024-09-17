@@ -1,5 +1,5 @@
 
-# `save_text_file()` Function
+# `save_text_file()`
 
 The `save_text_file()` function is used to save various types of data to a specified file. It can handle strings, lists, and dictionaries, and allows specifying the file mode (write or append). This function also handles exceptions and logs errors if they occur.
 
