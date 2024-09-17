@@ -26,6 +26,7 @@
   - [`save_video_from_url()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#save_video_from_url)
   - [`get_video_data()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#get_video_data)
   - [`get_video_data()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#get_video_data)
-  [Text2png module](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#texttoimagegenerator-class)
+  [`TextToImageGenerator` class](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#texttoimagegenerator-class)  class generates PNG images of text lines using the Pillow library. It offers various configuration options for customizing the appearance of the generated images.
+  - [`generate_images()`](https://github.com/hypo69/tiny-utils/wiki/Image-and-video#generate_images)  Generates PNG images for a list of text lines.
 
 
