@@ -1,7 +1,7 @@
 # Меню
 
 - [Home](#)
-- [`pprint()` function]('https://github.com/hypo69/tiny-utils/wiki/pprint')
+- [`pprint()`](https://github.com/hypo69/tiny-utils/wiki/pprint) function
 - [Features](#)
 - [Contact](#)
 - More
