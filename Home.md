@@ -70,7 +70,14 @@ This module provides a collection of utilities for handling various data formats
   - [`base64_to_tmpfile()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#base64_to_tmpfile)  
     Decodes Base64 encoded content and writes it to a temporary file with the same extension as the provided file name. Returns the path to the temporary file.
   - [`csv2dict()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#csv2dict)  
-    Converts CSV data to JSON format, returning the data as a list of dictionaries or a list of values, depending on the CSV structure.
+    function converts CSV data to `dict`, returning the data as a list of dictionaries or a list of values, depending on the CSV structure.
   - [`csv2json()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#csv2json)  
-    Converts CSV data to JSON format, returning the data as a list of dictionaries or a list of values, depending on the CSV structure.
+    function converts CSV data to JSON format, returning the data as a list of dictionaries or a list of values, depending on the CSV structure.
+  - [`json2csv()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#json2csv)  
+     function converts JSON data or a JSON file to CSV format with a comma delimiter and writes it to a specified CSV file.
+  - [`dict2csv()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#dict2csv)  
+     function saves a list of dictionaries to a CSV file.
+  - [`dict2ns()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#dict2ns)  function recursively converts dictionaries to `SimpleNamespace` objects. It can handle nested dictionaries and lists of dictionaries, converting all of them into `SimpleNamespace` objects.
+  - [`ns2dict()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#ns2dict)  function recursively converts `SimpleNamespace` objects back into dictionaries. It can handle nested `SimpleNamespace` objects and lists of `SimpleNamespace` objects, converting all of them into dictionaries.
+## Tests
 ## Tests
