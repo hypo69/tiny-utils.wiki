@@ -15,7 +15,7 @@
   - [`save_csv_file()`](#)
   - [`json_to_csv()`](#)
   - [`csv_to_json()`](#)
-- Image manipulation
+- Image an video manipulation
   - [`save_png_from_url()`](#)
   - [`save_png()`](#)
   - [`get_image_data()`](#)
