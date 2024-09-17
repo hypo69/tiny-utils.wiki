@@ -1,10 +1,9 @@
 # Меню
 
 - [Home](#)
-- [`pprint()`](https://github.com/hypo69/tiny-utils/wiki/pprint) function
-- [Features](#)
-- [Contact](#)
-- More
+- Printing
+  - [`pprint()`](https://github.com/hypo69/tiny-utils/wiki/pprint) function
+- Files and Directories
   - [About](#)
   - [Help](#)
   - [Donate](#)
