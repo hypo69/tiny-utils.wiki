@@ -64,7 +64,7 @@ success = save_text_file(data="Appending new line.", file_path="output.txt", mod
 
 **Output**: `True` if the operation was successful, `False` otherwise.
 
-# `read_text_file()` Function
+# `read_text_file()`
 
 The `read_text_file()` function reads the contents of a text file and returns it as either a single string or a list of lines. It handles files with different encodings and includes error handling.
 
@@ -120,7 +120,7 @@ print(content)
 None
 ```
 
-# `get_filenames()` Function
+# `get_filenames()`
 
 The `get_filenames()` function retrieves all filenames from a specified directory. It supports filtering by file extension and handles errors gracefully.
 
@@ -176,7 +176,7 @@ print(filenames)
 []
 ```
 
-# `get_directory_names()` Function
+# `get_directory_names()`
 
 The `get_directory_names()` function retrieves all directory names from a specified directory. It handles errors and logs them if they occur.
 
