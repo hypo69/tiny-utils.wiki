@@ -255,3 +255,37 @@ if __name__ == "__main__":
     import asyncio
     asyncio.run(main())
 ```
+# `dicst2ns_ns2dict` Module
+
+## `dict2ns()`
+
+The `dict2ns` function recursively converts dictionaries to `SimpleNamespace` objects. It can handle nested dictionaries and lists of dictionaries, converting all of them into `SimpleNamespace` objects.
+
+### How the function works:
+
+1. **Dictionary Handling**: Recursively converts dictionaries to `SimpleNamespace` objects.
+2. **List Handling**: Converts lists of dictionaries to lists of `SimpleNamespace` objects.
+3. **Non-Dict Data**: Returns other data types unchanged.
+
+### Args:
+- **data (dict | list | any)**: The data to convert. This can be a dictionary, a list of dictionaries, or any other data type.
+
+### Returns:
+- **SimpleNamespace | list[SimpleNamespace] | any**: Converted data as a `SimpleNamespace` object or a list of `SimpleNamespace` objects, or the original data if it is not a dictionary or list.
+
+### Example:
+
+```python
+>>> data_dict = {
+...     "name": "Alice",
+...     "age": 30,
+...     "address": {
+...         "street": "123 Main St",
+...         "city": "Wonderland"
+...     }
+... }
+>>> ns_obj = dict2ns(data_dict)
+>>> print(ns_obj.name)
+Alice
+>>> print(ns_obj.address.street)
+123 Main St
