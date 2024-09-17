@@ -15,10 +15,10 @@
   - [`merge_dicts()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#merge_dicts)  function merges a list of dictionaries into a single dictionary if they have the same structure.
   - [`convert_to_namespace()`](https://github.com/hypo69/tiny-utils/wiki/JSON-read-and-write#convert_to_namespace)   function converts a dictionary to a SimpleNamespace object.
 - CSV read snd write
-  - [`read_csv_file()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#read_csv_file)
-  - [`save_csv_file()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#save_csv_file)
-  - [`json_to_csv()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#json_to_csv)
-  - [`csv_to_json()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#csv_to_json)
+  - [`read_csv_file()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#read_csv_file)  function saves a list of dictionaries to a CSV file.
+  - [`save_csv_file()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#save_csv_file)   function reads the content of a CSV file and returns it as a list of dictionaries.
+  - [`json_to_csv()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#json_to_csv)  function converts a list of dictionaries from JSON format to a CSV file.
+  - [`csv_to_json()`](https://github.com/hypo69/tiny-utils/wiki/CSV-and-XLS-read-and-write#csv_to_json)  function converts CSV data to JSON format and saves it to a JSON file.
 - Image and video manipulation
   - [`save_png_from_url()`](#)
   - [`save_png()`](#)
