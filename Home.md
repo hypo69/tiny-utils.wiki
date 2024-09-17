@@ -81,4 +81,4 @@ This module provides a collection of utilities for handling various data formats
   - [`ns2dict()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#ns2dict)  function recursively converts `SimpleNamespace` objects back into dictionaries. It can handle nested `SimpleNamespace` objects and lists of `SimpleNamespace` objects, converting all of them into dictionaries.
 ## Testing
   - [dict2namespace_namespace2dict](https://github.com/hypo69/tiny-utils/wiki/Testing#guide-for-dict2namespace-and-namespace2dict-test-cases)
-https://github.com/hypo69/tiny-utils/wiki/Testing#guide-for-dict2namespace-and-namespace2dict-test-cases)
+https://github.com/hypo69/tiny-utils/wiki/Testing#guide-for-dict2namespace-and-namespace2dict-test-cases) dict2namespace_namespace2dict
