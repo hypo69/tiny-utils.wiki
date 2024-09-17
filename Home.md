@@ -73,3 +73,4 @@ This module provides a collection of utilities for handling various data formats
     Converts CSV data to JSON format, returning the data as a list of dictionaries or a list of values, depending on the CSV structure.
   - [`csv2json()`](https://github.com/hypo69/tiny-utils/wiki/Convertors#csv2json)  
     Converts CSV data to JSON format, returning the data as a list of dictionaries or a list of values, depending on the CSV structure.
+## Tests
