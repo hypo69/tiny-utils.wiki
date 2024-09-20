@@ -35,7 +35,7 @@ Should an error occur during file reading or data printing, `pprint` outputs inf
 pprint("Hello, World!")
 ```
  #### output
- ```>>>'Hello, World!'```
+ ```'Hello, World!'```
 
 ### Example 2.1: printing list
 ```python
@@ -51,7 +51,7 @@ example_list = [
 pprint(example_list)
 ```
  #### output
- ```>>>[
+ ```[
 	Hello, World! - <class 'str'>
 	C:/example/path - <class 'pathlib.PosixPath'>
 	42 - <class 'int'>
