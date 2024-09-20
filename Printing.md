@@ -30,12 +30,17 @@ Should an error occur during file reading or data printing, `pprint` outputs inf
 6. **Error Handling**: Gracefully manages errors by printing error messages rather than raising exceptions.
 
 ### Usage Examples
+## Example 2.1: printing list
+```python
+pprint("Hello, World!")
+```
+ ## output
+ ```>>>'Hello, World!'```
 
-
-# pprint Examples
-
+## Example 2.1: printing list
+```python
 from pathlib import Path
-## Example 1: print string
+
 example_list = [
     "Hello, World!",
     Path("C:/example/path"),
@@ -44,19 +49,14 @@ example_list = [
 ]
 
 pprint(example_list)
- ## output
- ```'Hello, World!'```
-
-## Example 2.1: printing list
-```python
-example_list = [
-    "Hello, World!",
-    Path("/example/path"),
-    42,
-    {"key": "value"}
-]
-pprint(example_list)
 ```
+ ## output
+ ```>>>[
+	Hello, World! - <class 'str'>
+	C:/example/path - <class 'pathlib.PosixPath'>
+	42 - <class 'int'>
+	{'key': 'value'} - <class 'dict'>
+]```
 
 ## Example 3: Printing First 5 Lines from a CSV File
 ```python
