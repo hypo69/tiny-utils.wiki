@@ -29,15 +29,15 @@ Should an error occur during file reading or data printing, `pprint` outputs inf
 5. **File Handling**: `.txt`, `.csv`, `.xls`, and `.xlsx` files are printed based on their contents.
 6. **Error Handling**: Gracefully manages errors by printing error messages rather than raising exceptions.
 
-### Usage Examples
-## Example 2.1: printing list
+## Usage Examples
+### Example 1: printing string
 ```python
 pprint("Hello, World!")
 ```
- ## output
+ #### output
  ```>>>'Hello, World!'```
 
-## Example 2.1: printing list
+### Example 2.1: printing list
 ```python
 from pathlib import Path
 
@@ -50,7 +50,7 @@ example_list = [
 
 pprint(example_list)
 ```
- ## output
+ #### output
  ```>>>[
 	Hello, World! - <class 'str'>
 	C:/example/path - <class 'pathlib.PosixPath'>
