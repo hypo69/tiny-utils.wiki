@@ -1,8 +1,4 @@
-
 # `pprint()` Function
-
-
-# `pprint` Function
 
 The `pprint` function is designed for enhanced data output formatting to improve readability. It allows for "pretty-printing" 
 various data types such as dictionaries, lists, strings, and objects, as well as reading and printing the contents of text files including CSV and XLS/XLSX files.
