@@ -2,11 +2,11 @@
 
 This module provides a collection of utilities for handling various data formats, including text, JSON, CSV, and Excel files, as well as image and video processing. Each section includes functions and classes designed to simplify data manipulation, file operations, and media handling.
 
-## Navigation
-
 - **Printing**
+      A versatile function that handles various data types and structures such as strings, dictionaries, lists, and objects. It supports file reading when a file path is provided as a string.
+
   - [`pprint()`](https://github.com/hypo69/tiny-utils/wiki/Printing#pprint-function)  
-    A versatile function that handles various data types and structures such as strings, dictionaries, lists, and objects. It supports file reading when a file path is provided as a string.
+
 
 - **Files and Directories**
   - [`save_text_file()`](https://github.com/hypo69/tiny-utils/wiki/Files-and-Directories#save_text_file)  
