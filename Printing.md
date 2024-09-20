@@ -34,18 +34,20 @@ Should an error occur during file reading or data printing, `pprint` outputs inf
 
 # pprint Examples
 
-## Example 1: Pretty Printing a Dictionary
-```python
-example_dict = {
-    'name': 'Alice',
-    'age': 30,
-    'hobbies': ['reading', 'hiking', 'coding'],
-    'address': {'city': 'New York', 'country': 'USA'}
-}
-pprint(example_dict)
-```
+from pathlib import Path
+## Example 1: print string
+example_list = [
+    "Hello, World!",
+    Path("C:/example/path"),
+    42,
+    {"key": "value"}
+]
 
-## Example 2: Pretty Printing a List
+pprint(example_list)
+ ## output
+ ```'Hello, World!'```
+
+## Example 2.1: printing list
 ```python
 example_list = [
     "Hello, World!",
