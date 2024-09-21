@@ -17,10 +17,10 @@ The `pprint` function offers developers a solution for more readable and structu
 - **CSV Files**: Outputs the first few lines of CSV files, aiding quick data inspection.
 - **XLS/XLSX Files**: Prints the first few rows of spreadsheets, offering immediate insights into the data structure.
 
-### Error Handling and Graceful Degradation
+#### Error Handling and Graceful Degradation
 Should an error occur during file reading or data printing, `pprint` outputs informative error messages, ensuring that the program continues to operate without halting execution.
 
-### Function Workflow
+#### Function Workflow
 
 1. **String Data Processing**: If the input is a string and a valid file path, the function reads and prints the file contents. If not, it prints the string directly.
 2. **Dictionaries**: All `Path` objects are converted to strings, and the dictionary is printed in a JSON-like format with indented output.
