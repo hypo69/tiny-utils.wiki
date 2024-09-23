@@ -1,1 +1,1 @@
-Treat the developer to a cup of coffee for boosting enthusiasm in development: https://buymeacoffee.com/onelastbit0
+Treat the developer to a cup of coffee for boosting enthusiasm in development: https://boosty.to/hypo69
